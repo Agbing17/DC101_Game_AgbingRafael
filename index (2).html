@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dino Runner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+
+  <!-- START SCREEN -->
+  <div class="screen active" id="start">
+    <h1>Dino Runner</h1>
+    <p>Press Space or Click to Jump!</p>
+    <button onclick="startGame()">Start</button>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div class="screen" id="game">
+    <div class="hud">
+      <div>
+        <span>Score: <b id="score">0</b></span>
+        <span style="margin-left: 20px;">Multiplier: <b id="multiplier">x1</b></span>
+      </div>
+      <div>
+        <span>High: <b id="high">0</b></span>
+        <span style="margin-left: 20px;">Combo: <b id="combo">0</b></span>
+      </div>
+    </div>
+
+    <div class="world">
+      <div id="dino"></div>
+      <div id="shield" class="shield"></div>
+      <div class="ground"></div>
+    </div>
+
+    <div class="powerups-display" id="powerupsDisplay"></div>
+  </div>
+
+  <!-- GAME OVER SCREEN -->
+  <div class="screen" id="over">
+    <h2>Game Over</h2>
+    <p>Score: <b id="finalScore">0</b></p>
+    <p>High Score: <b id="finalHigh">0</b></p>
+    <button onclick="restart()">Restart</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
